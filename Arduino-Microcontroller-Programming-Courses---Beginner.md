@@ -13,6 +13,7 @@ You will learn about electronics and programming, starting from the very basics 
 * Internet of things and Robotics
 * Build your own innovative project with Arduino
 
+### Contents
 
 1. Introduction to Arduino
 1. LED Blink
