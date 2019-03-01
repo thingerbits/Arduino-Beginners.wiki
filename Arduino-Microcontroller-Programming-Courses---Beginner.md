@@ -14,16 +14,16 @@ You will learn about electronics and programming, starting from the very basics 
 * Build your own innovative project with Arduino
 
 
-01 – Introduction to Arduino
-02 – LED Blink
-03 – LED bar graph
-04 – LED Blink Smoothly
-05 – Control LED & Push Button
-06 – Serial Communication
-07 – Analog Digital Convert
-08 – RGB LED
-09 – Buzzer
-10 – Temperature Sensor
+1. Introduction to Arduino
+1. LED Blink
+1. LED bar graph
+1. LED Blink Smoothly
+1. Control LED & Push Button
+1. Serial Communication
+1. Analog Digital Convert
+1. RGB LED
+1. Buzzer
+1. Temperature Sensor
  
 
 Want to get creative? You’ll see that everyone can become a maker Join us!
