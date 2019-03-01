@@ -1,5 +1,3 @@
-# Arduino Microcontroller Programming Courses - Beginner
-
 The Arduino is an open-source computer hardware/software platform for building digital devices and interactive objects that can sense and control the physical world around them. In this course you will learn how the Arduino platform works in terms of the physical board and libraries and the IDE (integrated development environment). The course will also cover programming the Arduino using C code and accessing the pins on the board via the software to control external devices.
 
 This course is ideal for students in design or electronics. It’s also highly applicable for engineers, designers, or developers who want to strengthen their skills in interactive electronics. It suits those who are either completely new to Arduino or want to practice their skills with concrete coding challenges. Arduino gives anyone the power to innovate-from designing a connected object for their own home to launching a prototype of a product for their own business.
